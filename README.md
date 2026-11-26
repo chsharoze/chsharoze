@@ -17,4 +17,4 @@ HubSpot Certified Trainer · HubSpot Solutions Partner · founder of [RevOpsDev]
 - **[NetworkDays](https://networkdays.io)**: a HubSpot app I built and operate, with workflow
   actions for business days, country holidays and company holidays.
 
-[sharozeiftikhar.com](https://sharozeiftikhar.com) · [LinkedIn](https://www.linkedin.com/in/sharoze/) · [ORCID](https://orcid.org/0009-0007-6846-939X) · [YouTube](https://www.youtube.com/@RevOpsDev)
+[sharozeiftikhar.com](https://sharozeiftikhar.com) · [LinkedIn](https://www.linkedin.com/in/sharoze/) · [ORCID](https://orcid.org/0009-0007-6846-939X)
