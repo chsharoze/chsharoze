@@ -56,7 +56,7 @@ Architect at Value-First Team and through RevOpsDev.
 - **[cli-relay](https://github.com/chsharoze/cli-relay)**: a persistent CLI router that resumes
   named sessions across AI coding-agent backends. `npm i -g cli-relay`<br>
   `Node.js` `Codex` `Claude Code`
-- **[revopsdev-mcp](https://github.com/revopsdev/revopsdev-mcp)**: a remote MCP server that gives
+- **revopsdev-mcp**: a remote MCP server at `mcp.revopsdev.com/mcp` that gives
   AI assistants my availability, meeting requests and reviewed HubSpot notes.<br>
   `Cloudflare Workers` `MCP` `HubSpot`
 
