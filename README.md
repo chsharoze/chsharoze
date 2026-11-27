@@ -46,6 +46,9 @@ Architect at Value-First Team and through RevOpsDev.
 
 ## Featured
 
+- **[NetworkDays](https://networkdays.io)**: a HubSpot app I built and operate, with workflow
+  actions for business days, country holidays and company holidays.<br>
+  `HubSpot app` `workflow actions`
 - **[Enforced Approval](https://github.com/chsharoze/enforced-approval)**: an open draft
   specification for servers that refuse an AI agent's write until a person approves that
   exact change. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24379987.svg)](https://doi.org/10.5281/zenodo.24379987)<br>
@@ -56,9 +59,6 @@ Architect at Value-First Team and through RevOpsDev.
 - **[revopsdev-mcp](https://github.com/revopsdev/revopsdev-mcp)**: a remote MCP server that gives
   AI assistants my availability, meeting requests and reviewed HubSpot notes.<br>
   `Cloudflare Workers` `MCP` `HubSpot`
-- **[NetworkDays](https://networkdays.io)**: a HubSpot app I built and operate, with workflow
-  actions for business days, country holidays and company holidays.<br>
-  `HubSpot app` `workflow actions`
 
 ## Get in touch
 
